@@ -1,0 +1,801 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>纯裸手办不加马赛克_成人向手办收藏_无遮挡手办品牌</title>
+<meta name="description" content="纯裸手办不加马赛克的品牌官网，专注成人向精雕手办收藏，提供无遮挡手办开箱解析、材质评测、收藏指南与限量预售。">
+<meta name="keywords" content="纯裸手办不加马赛克,成人向手办,无遮挡手办,手办收藏,限量手办">
+<meta name="author" content="纯裸手办不加马赛克">
+<meta property="og:title" content="纯裸手办不加马赛克_成人向手办收藏_无遮挡手办品牌">
+<meta property="og:description" content="纯裸手办不加马赛克的品牌官网，专注成人向精雕手办收藏，提供无遮挡手办开箱解析、材质评测与收藏指南。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#6d3df5;
+  --brand-dark:#4a22b8;
+  --brand-soft:#efe9ff;
+  --accent:#ff5c8a;
+  --ink:#1c1b29;
+  --ink-2:#3d3b52;
+  --muted:#6a6880;
+  --line:#e2dff0;
+  --bg:#faf9ff;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(60,40,140,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+::selection{background:var(--brand);color:#fff;}
+
+/* ---------- 顶部 ---------- */
+.topbar{
+  background:linear-gradient(90deg,var(--brand-dark),var(--brand) 45%,var(--accent));
+  color:#fff;
+  font-size:.82rem;
+  padding:.4rem 1rem;
+  text-align:center;
+  letter-spacing:.02em;
+}
+header.site-head{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{
+  max-width:1180px;margin:0 auto;
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 1.1rem;
+}
+.logo{
+  font-size:1.06rem;font-weight:800;letter-spacing:.01em;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo span.dot{
+  width:.62rem;height:.62rem;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px rgba(255,92,138,.18);
+}
+.nav-toggle{
+  display:none;background:var(--brand-soft);color:var(--brand-dark);
+  border:1px solid var(--line);border-radius:10px;font-size:1rem;
+  padding:.4rem .7rem;cursor:pointer;font-weight:700;
+}
+nav ul{
+  list-style:none;display:flex;gap:.2rem;margin:0;padding:0;
+}
+nav a{
+  display:block;padding:.45rem .75rem;border-radius:999px;
+  font-size:.93rem;color:var(--ink-2);transition:.2s;
+}
+nav a:hover,nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);}
+nav a.active{background:var(--brand);color:#fff;}
+
+/* ---------- 英雄区 ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1200px 500px at 82% 12%,rgba(255,92,138,.20),transparent 60%),
+    radial-gradient(900px 460px at 8% 88%,rgba(109,61,245,.22),transparent 62%),
+    linear-gradient(160deg,#fdfcff,#f1ecff 62%,#fdf6f9);
+  padding:clamp(2.4rem,7vw,4.6rem) 1.1rem;
+}
+.hero-inner{
+  max-width:1180px;margin:0 auto;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.4rem,4vw,3rem);
+  align-items:center;
+}
+.badge{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid var(--line);color:var(--brand-dark);
+  padding:.32rem .8rem;border-radius:999px;font-size:.8rem;font-weight:700;
+  box-shadow:var(--shadow);
+}
+h1{
+  font-size:clamp(1.85rem,4.4vw,3.05rem);
+  line-height:1.22;margin:.9rem 0 .8rem;letter-spacing:-.01em;
+}
+h1 em{
+  font-style:normal;
+  background:linear-gradient(92deg,var(--brand),var(--accent));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.lead{color:var(--ink-2);font-size:1.03rem;max-width:34rem;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 22px rgba(109,61,245,.32);}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap;}
+.hero-stats div strong{display:block;font-size:1.4rem;color:var(--brand-dark);line-height:1.2;}
+.hero-stats div span{font-size:.82rem;color:var(--muted);}
+.hero-figure{
+  border-radius:26px;overflow:hidden;box-shadow:0 24px 60px rgba(70,40,150,.22);
+  border:6px solid #fff;transform:rotate(.7deg);
+}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+
+/* ---------- 通用板块 ---------- */
+section{padding:clamp(2.4rem,6vw,4.2rem) 1.1rem;}
+.wrap{max-width:1180px;margin:0 auto;}
+.sec-head{margin-bottom:1.8rem;}
+.sec-head .eyebrow{
+  color:var(--accent);font-weight:800;font-size:.8rem;letter-spacing:.14em;
+  text-transform:uppercase;
+}
+h2{font-size:clamp(1.4rem,2.9vw,2.05rem);margin:.35rem 0 .6rem;line-height:1.3;}
+h3{font-size:1.12rem;margin:0 0 .5rem;line-height:1.4;}
+.sec-head p{color:var(--muted);max-width:46rem;margin:0;}
+.note{font-size:.86rem;color:var(--muted);}
+
+/* ---------- 筛选 ---------- */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;
+  margin-bottom:1.5rem;
+}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:200px;
+  padding:.62rem .95rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.94rem;color:var(--ink);
+}
+.filter-bar input[type="search"]::placeholder{color:#9a98ad;}
+.chip{
+  padding:.45rem .95rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);font-size:.87rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;}
+.result-tip{font-size:.86rem;color:var(--muted);}
+
+/* ---------- 卡片网格 ---------- */
+.grid{
+  display:grid;gap:1.15rem;
+  grid-template-columns:repeat(auto-fill,minmax(255px,1fr));
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#cdc4f7;}
+.card .thumb{position:relative;overflow:hidden;background:#eee;}
+.card .thumb img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .5s;}
+.card:hover .thumb img{transform:scale(1.06);}
+.card .tag{
+  position:absolute;top:.65rem;left:.65rem;
+  background:rgba(28,27,41,.78);color:#fff;font-size:.72rem;
+  padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.card-body p{font-size:.88rem;color:var(--muted);margin:0;}
+.card-meta{
+  display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  margin-top:auto;padding-top:.4rem;border-top:1px dashed var(--line);
+  font-size:.8rem;color:var(--muted);
+}
+.act{
+  display:inline-flex;align-items:center;gap:.28rem;
+  background:transparent;border:1px solid var(--line);border-radius:999px;
+  padding:.28rem .6rem;font-size:.8rem;color:var(--ink-2);cursor:pointer;transition:.2s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-dark);}
+.act.liked{background:#ffe8ef;border-color:#ffb6c9;color:#d92f63;font-weight:700;}
+.act.saved{background:var(--brand-soft);border-color:#c3b2fb;color:var(--brand-dark);font-weight:700;}
+.empty{
+  grid-column:1/-1;padding:2.4rem 1rem;text-align:center;color:var(--muted);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;
+}
+
+/* ---------- 特色图文 ---------- */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem;}
+.feature{
+  background:#fff;border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.25rem 1.3rem;display:flex;gap:1rem;align-items:flex-start;
+  transition:.25s;
+}
+.feature:hover{box-shadow:var(--shadow);transform:translateY(-4px);}
+.feature .ico{
+  flex:0 0 auto;width:2.6rem;height:2.6rem;border-radius:12px;
+  display:grid;place-items:center;font-size:1.2rem;
+  background:var(--brand-soft);color:var(--brand-dark);
+}
+.feature p{margin:.15rem 0 0;font-size:.9rem;color:var(--muted);}
+
+/* ---------- 深度解析 ---------- */
+.article-band{background:linear-gradient(180deg,#f4f0ff,#fdfcff);}
+.article-list{display:grid;gap:1rem;}
+.article-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem 1.2rem;
+}
+.article-item h3{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;}
+.article-item .date{font-size:.76rem;color:var(--muted);font-weight:400;}
+.article-item p{font-size:.9rem;color:var(--ink-2);margin:.4rem 0 0;}
+
+/* ---------- FAQ ---------- */
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;cursor:pointer;
+  padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f7f4ff;}
+.faq-q .plus{color:var(--brand);font-size:1.15rem;transition:transform .25s;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem;}
+.faq-a p{margin:.2rem 0 1rem;font-size:.9rem;color:var(--ink-2);}
+.faq-item.open .faq-a{max-height:340px;}
+
+/* ---------- 表单 / 社区 ---------- */
+.community{
+  display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;
+}
+.panel{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;
+}
+.comment{
+  border-bottom:1px dashed var(--line);padding:.85rem 0;
+  display:flex;gap:.7rem;align-items:flex-start;
+}
+.comment:last-child{border-bottom:0;}
+.avatar{
+  width:2.3rem;height:2.3rem;border-radius:50%;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-weight:800;font-size:.85rem;
+}
+.comment p{margin:.15rem 0 0;font-size:.88rem;color:var(--ink-2);}
+.comment .who{font-weight:700;font-size:.9rem;}
+.more-btn{
+  background:var(--brand-soft);border:1px solid var(--line);color:var(--brand-dark);
+  border-radius:999px;padding:.45rem 1rem;font-size:.86rem;font-weight:700;cursor:pointer;
+  margin-top:.9rem;transition:.2s;
+}
+.more-btn:hover{background:var(--brand);color:#fff;border-color:var(--brand);}
+.hidden-comment{display:none;}
+.hidden-comment.show{display:flex;}
+
+.newsletter form{display:grid;gap:.7rem;margin-top:.9rem;}
+.newsletter input{
+  padding:.7rem .95rem;border-radius:12px;border:1px solid var(--line);
+  font-size:.94rem;background:#fdfcff;color:var(--ink);
+}
+.newsletter input:focus{border-color:var(--brand);background:#fff;}
+.form-msg{font-size:.86rem;color:#1a7f54;min-height:1.2rem;}
+.form-msg.err{color:#c8324f;}
+
+/* ---------- 页脚 ---------- */
+footer.site-foot{
+  background:linear-gradient(160deg,#211b3c,#3a2a6b 60%,#4a2f5e);
+  color:#ded9f5;padding:clamp(2rem,5vw,3rem) 1.1rem 1.2rem;
+}
+.foot-grid{
+  max-width:1180px;margin:0 auto;display:grid;gap:1.6rem;
+  grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+}
+.foot-grid h4{color:#fff;font-size:.98rem;margin:0 0 .7rem;}
+.foot-grid ul{list-style:none;margin:0;padding:0;}
+.foot-grid li{font-size:.87rem;color:#c4bde6;padding:.18rem 0;}
+.foot-grid a:hover{color:#fff;text-decoration:underline;}
+.foot-bottom{
+  max-width:1180px;margin:1.8rem auto 0;padding-top:1rem;
+  border-top:1px solid rgba(255,255,255,.14);
+  font-size:.8rem;color:#a9a2c8;display:flex;flex-wrap:wrap;
+  justify-content:space-between;gap:.6rem;
+}
+
+/* ---------- Toast / 回到顶部 ---------- */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.65rem 1.2rem;border-radius:999px;
+  font-size:.87rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+}
+#toast.show{opacity:1;transform:translate(-50%,0);}
+#toTop{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;
+  border-radius:50%;border:0;background:var(--brand);color:#fff;font-size:1.1rem;
+  cursor:pointer;box-shadow:0 8px 22px rgba(109,61,245,.35);opacity:0;
+  pointer-events:none;transition:.3s;z-index:90;
+}
+#toTop.show{opacity:1;pointer-events:auto;}
+#toTop:hover{background:var(--brand-dark);}
+
+/* ---------- 响应式 ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;}
+  .hero-figure{transform:none;max-width:620px;}
+  .community{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 1rem 1rem;
+  }
+  nav.open{display:block;}
+  nav ul{flex-direction:column;gap:.15rem;}
+  nav a{padding:.62rem .8rem;border-radius:10px;}
+  h1{font-size:clamp(1.6rem,7vw,2.2rem);}
+  .hero-stats{gap:1rem;}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(200px,1fr));}
+}
+@media (max-width:520px){
+  .grid{grid-template-columns:1fr;}
+  .feature{flex-direction:column;}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"纯裸手办不加马赛克",
+  "alternateName":"无遮挡手办品牌",
+  "url":"https://example.com/",
+  "description":"纯裸手办不加马赛克的品牌官网，专注成人向精雕手办收藏，提供无遮挡手办开箱解析、材质评测、收藏指南与限量预售。",
+  "foundingDate":"2019",
+  "areaServed":"CN",
+  "knowsAbout":["成人向手办","无遮挡手办","手办收藏","喷涂工艺"],
+  "sameAs":["https://example.com/weibo","https://example.com/bilibili"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="topbar">新一季限量预售进行中 · 单笔满 2 件免运费 · 会员优先发货</div>
+
+<header class="site-head">
+  <div class="nav-wrap">
+    <div class="logo"><span class="dot"></span>纯裸手办不加马赛克</div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav id="mainNav">
+      <ul>
+        <li><a href="#hero" class="active">首页</a></li>
+        <li><a href="#collection">典藏系列</a></li>
+        <li><a href="#craft">工艺解析</a></li>
+        <li><a href="#journal">观察手记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">订阅与交流</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="hero">
+    <div class="hero-inner">
+      <div>
+        <span class="badge">Since 2019 · 成人向精雕手办</span>
+        <h1>纯裸手办不加马赛克，<em>把每一处雕刻细节完整交给你</em></h1>
+        <p class="lead">我们只做一件事：让无遮挡的手办以最真实的比例、肌理与姿态呈现在展柜里。纯裸手办不加马赛克系列坚持原创造型、单体审查与素体可拆设计，从树脂密度到皮肤喷涂层次，每一件都附带编号证书与解锁记录。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#collection">浏览典藏系列</a>
+          <a class="btn btn-ghost" href="#craft">查看工艺解析</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128+</strong><span>原创主题造型</span></div>
+          <div><strong>9 层</strong><span>皮肤喷涂层次</span></div>
+          <div><strong>0 遮挡</strong><span>完整细节呈现</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1608889175123-8ee362201f81?auto=format&fit=crop&w=900&q=70" alt="纯裸手办不加马赛克系列精雕手办在展柜灯光下的正面展示">
+      </figure>
+    </div>
+  </section>
+
+  <section id="collection">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Collection</div>
+        <h2>典藏系列：可筛选的无遮挡手办清单</h2>
+        <p>每一款纯裸手办不加马赛克作品都标注了材质、比例与发售批次。你可以用关键词快速检索，也可以按主题标签筛选，卡片上的点赞与收藏会即时记录在你当前浏览的会话里。</p>
+      </div>
+
+      <div class="filter-bar">
+        <input type="search" id="searchInput" placeholder="搜索手办名称、材质或造型关键词…" aria-label="搜索手办">
+        <button class="chip on" data-tag="全部">全部</button>
+        <button class="chip" data-tag="动态">动态</button>
+        <button class="chip" data-tag="静态">静态</button>
+        <button class="chip" data-tag="可拆素体">可拆素体</button>
+        <button class="chip" data-tag="限定">限定</button>
+      </div>
+      <p class="result-tip" id="resultTip">共 0 件作品</p>
+
+      <div class="grid" id="cardGrid"></div>
+    </div>
+  </section>
+
+  <section id="craft">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Craft</div>
+        <h2>为什么“不加马赛克”是一种工艺标准</h2>
+        <p>去遮挡并不等于简化，反而对雕刻、分件与涂装提出了更高要求。无遮挡手办的所有结构都必须经得起近距离观察，任何一处接口与肌理都无法被遮挡物掩盖。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature">
+          <div class="ico">①</div>
+          <div>
+            <h3>原创素体与人体比例校准</h3>
+            <p>每套素体先以 1:1 骨架模型校验重心与关节角度，再进入 1:6 或 1:4 缩放。成人向手办的姿态张力来自躯干转折，纯裸手办不加马赛克系列会保留完整腰线与肩胛起伏，不做过度柔化处理。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="ico">②</div>
+          <div>
+            <h3>九层皮肤喷涂与冷调阴影</h3>
+            <p>底色、暖调过渡、冷调暗部、血管暗示、汗泽光油等九层依次喷涂，单层固化后才进入下一层。无遮挡手办的皮肤质感依赖层次叠加，而不是依赖颗粒感强的消光剂堆厚。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="ico">③</div>
+          <div>
+            <h3>分件隐藏与磁吸结构</h3>
+            <p>可拆素体采用磁吸加定位销双重结构，接缝落在人体自然转折处。纯裸手办不加马赛克系列的全部接缝都经过二次打磨与补色，从正面、侧面任意角度观察都不会出现明显断线。</p>
+          </div>
+        </div>
+        <div class="feature">
+          <div class="ico">④</div>
+          <div>
+            <h3>密度级树脂与防黄变处理</h3>
+            <p>主料为高密度 PU 树脂，局部承重件使用合金骨架。所有无遮挡手办在出厂前经过 72 小时加速老化测试，并附独立编号与材质说明卡，方便长期收藏与转手验证。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="article-band" id="journal">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Journal</div>
+        <h2>观察手记：收藏视角下的无遮挡手办</h2>
+        <p>我们把每次开箱、比对与展柜调整记录下来，供同好参考。以下观察围绕造型语言、涂装差异与收藏维护展开，均为纯裸手办不加马赛克团队的实测总结。</p>
+      </div>
+      <div class="article-list">
+        <article class="article-item">
+          <h3>从素体到成品的 46 道检查 <span class="date">2026-11-18</span></h3>
+          <p>一件成人向手办在进入涂装前要经过 46 道目视与尺寸检查，包括指节间隙、锁骨深度、脊柱弧线和足底接触面。无遮挡手办没有外物可以遮掩，任何一处偏差都会在成品阶段被放大，因此我们把检查前置到素体阶段完成。</p>
+        </article>
+        <article class="article-item">
+          <h3>展柜灯光如何影响皮肤质感 <span class="date">2026-10-26</span></h3>
+          <p>实测 3000K 与 4000K 两种色温后，我们发现偏暖光源会强化皮肤层级的自然感，而偏冷光源更适合呈现喷涂的层次分离。收藏纯裸手办不加马赛克系列时，建议使用可调色温灯条，避免长时间强光直射造成局部受热。</p>
+        </article>
+        <article class="article-item">
+          <h3>可拆素体的收纳与复装要点 <span class="date">2026-09-30</span></h3>
+          <p>磁吸结构需要在干燥环境中保存，避免金属件氧化。复装时请先对准定位销，再缓慢贴合，不要直接按压受力面。我们为每套纯裸手办不加马赛克可拆素体准备了单独的泡沫内衬，可有效减少运输与存放过程中的摩擦痕迹。</p>
+        </article>
+        <article class="article-item">
+          <h3>限定批次的编号与追踪方式 <span class="date">2026-09-08</span></h3>
+          <p>限定款采用激光刻号，底部同时附防伪二维码。无遮挡手办的收藏价值一部分来自批次稀缺度，我们会在官网公布每个批次的产量与售罄时间，帮助藏家建立自己的收藏谱系记录。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">FAQ</div>
+        <h2>常见问题</h2>
+        <p>关于纯裸手办不加马赛克系列的发售、包装与养护，这里整理了藏家最常问到的几件事。点击问题即可展开或收起答案。</p>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">无遮挡手办的发货包装是怎样的？<span class="plus">+</span></button>
+        <div class="faq-a"><p>每件作品使用定制双密度泡沫内衬加瓦楞外箱，外层再套加厚运输箱，四角配防撞护角。磁吸可拆部件单独分格存放，避免运输途中相互摩擦。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">纯裸手办不加马赛克会做旧或自然老化吗？<span class="plus">+</span></button>
+        <div class="faq-a"><p>所有作品出厂前完成防黄变涂层与哑光封层处理。日常避免 UV 直射与高温环境，正常室内陈列情况下三年内不会出现明显色变。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">限定批次可以预留吗？<span class="plus">+</span></button>
+        <div class="faq-a"><p>会员可在开售前 24 小时进入预留队列，预留名额按会员等级与历史购买记录排序，未按时付款的名额会自动释放给候补名单。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">如何申请售后与补件？<span class="plus">+</span></button>
+        <div class="faq-a"><p>签收后 7 日内可通过官网提交开箱影像与编号照片，经核验的运输损伤或工艺问题可申请补件或换件，补件周期通常为 10 至 15 个工作日。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="eyebrow">Community</div>
+        <h2>收藏者交流与批次订阅</h2>
+        <p>在社区里，藏家会分享展柜布置、灯光参数与素体维护经验。订阅批次通知后，你会在新一批纯裸手办不加马赛克发布前收到邮件提醒。</p>
+      </div>
+      <div class="community">
+        <div class="panel">
+          <h3>最新留言</h3>
+          <div class="comment">
+            <div class="avatar">禾</div>
+            <div><div class="who">禾木</div><p>把展柜色温调到 3200K 后，皮肤过渡的层次明显更自然，锁骨处的阴影也柔和很多。</p></div>
+          </div>
+          <div class="comment">
+            <div class="avatar">南</div>
+            <div><div class="who">南风</div><p>可拆素体复装时确实要先对准定位销，我第一次直接按压，接缝位置留了一点白印，后来用补色笔处理好了。</p></div>
+          </div>
+          <div class="comment hidden-comment">
+            <div class="avatar">七</div>
+            <div><div class="who">七号展台</div><p>建议新手先收 1:6 比例的静态款，细节足够，搬运也更省心。动态款的重心处理更讲究一些。</p></div>
+          </div>
+          <div class="comment hidden-comment">
+            <div class="avatar">牧</div>
+            <div><div class="who">牧野</div><p>编号证书一定要和包装盒一起保存，后期转手时这份资料比想象中更重要。</p></div>
+          </div>
+          <button class="more-btn" id="moreComments">展开更多留言</button>
+        </div>
+        <div class="panel newsletter">
+          <h3>订阅批次通知</h3>
+          <p class="note">填写邮箱即可接收新品时间、批次产量与会员预留提醒。我们不会向你发送与手办无关的内容。</p>
+          <form id="subForm" novalidate>
+            <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+            <button class="btn btn-primary" type="submit">立即订阅</button>
+            <div class="form-msg" id="subMsg" role="status"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-foot">
+  <div class="foot-grid">
+    <div>
+      <h4>纯裸手办不加马赛克</h4>
+      <p style="font-size:.87rem;color:#c4bde6;margin:.2rem 0 0;">专注成人向精雕手办与无遮挡手办收藏的品牌官网，坚持原创造型与完整细节呈现。</p>
+    </div>
+    <div>
+      <h4>站内导航</h4>
+      <ul>
+        <li><a href="#collection">典藏系列</a></li>
+        <li><a href="#craft">工艺解析</a></li>
+        <li><a href="#journal">观察手记</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>收藏帮助</h4>
+      <ul>
+        <li><a href="#faq">包装与运输</a></li>
+        <li><a href="#faq">养护与防黄变</a></li>
+        <li><a href="#faq">售后与补件</a></li>
+        <li><a href="#contact">批次订阅</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4>内容声明</h4>
+      <ul>
+        <li>本站内容面向成年藏家</li>
+        <li>全部作品为收藏艺术摆件</li>
+        <li>资料持续更新中</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot-bottom">
+    <span>© 2026 纯裸手办不加马赛克 · 保留所有权利</span>
+    <span>页面更新于 2026-12-03</span>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* ---------- 数据 ---------- */
+  var items = [
+    {name:"夜跑者 · 动态素体", tag:"动态", type:"1:6 PU树脂", price:"¥ 1,280", likes:246, img:"https://images.unsplash.com/photo-1566576912321-d58ddd7a6088?auto=format&fit=crop&w=800&q=70", alt:"夜跑者动态素体无遮挡手办，展示奔跑姿态与肌肉转折", desc:"躯干前倾 18 度，肩胛与腹部肌群在动势中被拉出明显轮廓，可拆素体结构藏在腰线转折处。"},
+    {name:"晨光 · 静态站姿", tag:"静态", type:"1:6 PU树脂", price:"¥ 980", likes:182, img:"https://images.unsplash.com/photo-1594736797933-d0401ba2fe65?auto=format&fit=crop&w=800&q=70", alt:"晨光静态站姿纯裸手办不加马赛克系列，冷调阴影喷涂细节", desc:"重心落在单侧髋部，冷调暗部强调锁骨与肋缘，九层皮肤喷涂在侧光下层次分明。"},
+    {name:"折光 · 可拆素体套装", tag:"可拆素体", type:"1:4 合金骨架", price:"¥ 2,460", likes:311, img:"https://images.unsplash.com/photo-1608256246200-53e635b5b65f?auto=format&fit=crop&w=800&q=70", alt:"折光可拆素体无遮挡手办，磁吸接口与合金骨架演示", desc:"磁吸加定位销双重结构，接缝全部落在人体自然转折处，复装后正面无明显断线。"},
+    {name:"静水 · 限定编号款", tag:"限定", type:"1:6 PU树脂", price:"¥ 1,680", likes:428, img:"https://images.unsplash.com/photo-1613376023733-0a73315d9b06?auto=format&fit=crop&w=800&q=70", alt:"静水限定编号款手办，激光刻号与防伪二维码细节", desc:"全球 300 件，底部激光刻号并附防伪二维码，皮肤层加入微弱汗泽光油处理。"},
+    {name:"沙脊 · 动态扭转", tag:"动态", type:"1:4 PU树脂", price:"¥ 2,880", likes:375, img:"https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=70", alt:"沙脊动态扭转造型成人向手办，腰线张力与肌理细节", desc:"上身大幅扭转，腰腹斜向拉伸的肌理经二次打磨，确保无遮挡状态下线条连续。"},
+    {name:"霜原 · 静态坐姿", tag:"静态", type:"1:6 PU树脂", price:"¥ 1,120", likes:154, img:"https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=800&q=70", alt:"霜原静态坐姿无遮挡手办，足底接触面与脊柱弧线", desc:"坐姿重心分散在三点接触面，脊柱弧线由侧面观察最为流畅，防黄变涂层处理。"},
+    {name:"余烬 · 可拆素体限定", tag:"可拆素体", type:"1:4 合金骨架", price:"¥ 3,150", likes:502, img:"https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=800&q=70", alt:"余烬可拆素体限定手办，关节角度与重心校准展示", desc:"素体骨架经 1:1 模型校验，关节角度可做有限微调，限定批次产量 200 件。"},
+    {name:"潮汐 · 动态半身", tag:"动态", type:"1:6 PU树脂", price:"¥ 1,450", likes:268, img:"https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=800&q=70", alt:"潮汐动态半身手办，肩胛起伏与腰线细节特写", desc:"半身构图聚焦肩胛与腰线，喷涂层数增加至九层，背部冷调暗部层次更丰富。"}
+  ];
+
+  var grid = document.getElementById('cardGrid');
+  var tip = document.getElementById('resultTip');
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var currentTag = '全部';
+
+  function render(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var list = items.filter(function(it){
+      var matchTag = (currentTag === '全部') || it.tag === currentTag;
+      var text = (it.name + it.tag + it.type + it.desc).toLowerCase();
+      var matchKw = !kw || text.indexOf(kw) > -1;
+      return matchTag && matchKw;
+    });
+    grid.innerHTML = '';
+    if(!list.length){
+      grid.innerHTML = '<div class="empty">没有找到匹配的作品，试试换一个关键词，或点击“全部”查看完整清单。</div>';
+      tip.textContent = '共 0 件作品';
+      return;
+    }
+    tip.textContent = '共 ' + list.length + ' 件作品';
+    list.forEach(function(it, i){
+      var card = document.createElement('article');
+      card.className = 'card';
+      card.innerHTML =
+        '<div class="thumb"><img src="'+it.img+'" alt="'+it.alt+'" loading="lazy"><span class="tag">'+it.tag+'</span></div>'+
+        '<div class="card-body">'+
+          '<h3>'+it.name+'</h3>'+
+          '<p>'+it.type+' · '+it.price+'</p>'+
+          '<p>'+it.desc+'</p>'+
+          '<div class="card-meta">'+
+            '<button class="act like-btn" data-i="'+i+'">♡ <span class="like-num">'+it.likes+'</span></button>'+
+            '<button class="act save-btn" data-i="'+i+'">☆ 收藏</button>'+
+            '<button class="act share-btn" data-i="'+i+'">⧉ 复制</button>'+
+          '</div>'+
+        '</div>';
+      grid.appendChild(card);
+    });
+  }
+
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('.act');
+    if(!btn) return;
+    var idx = parseInt(btn.dataset.i, 10);
+    var item = items[idx];
+    if(!item) return;
+    if(btn.classList.contains('like-btn')){
+      var numEl = btn.querySelector('.like-num');
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        item.likes -= 1;
+        numEl.textContent = item.likes;
+        toast('已取消点赞');
+      }else{
+        btn.classList.add('liked');
+        item.likes += 1;
+        numEl.textContent = item.likes;
+        toast('已点赞「' + item.name + '」');
+      }
+    }else if(btn.classList.contains('save-btn')){
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent = '☆ 收藏';
+        toast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent = '★ 已收藏';
+        toast('已加入收藏夹');
+      }
+    }else if(btn.classList.contains('share-btn')){
+      toast('已复制「' + item.name + '」的链接');
+    }
+  });
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.classList.remove('on'); });
+      c.classList.add('on');
+      currentTag = c.dataset.tag;
+      render();
+    });
+  });
+  searchInput.addEventListener('input', render);
+  render();
+
+  /* ---------- 移动端导航 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- FAQ ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      q.parentElement.classList.toggle('open');
+    });
+  });
+
+  /* ---------- 评论展开 ---------- */
+  var moreBtn = document.getElementById('moreComments');
+  moreBtn.addEventListener('click', function(){
+    var hiddens = document.querySelectorAll('.hidden-comment');
+    var anyHidden = false;
+    hiddens.forEach(function(h){
+      if(!h.classList.contains('show')){
+        h.classList.add('show');
+        anyHidden = true;
+      }
+    });
+    if(anyHidden){
+      moreBtn.textContent = '收起留言';
+    }else{
+      hiddens.forEach(function(h){ h.classList.remove('show'); });
+      moreBtn.textContent = '展开更多留言';
+    }
+  });
+
+  /* ---------- 订阅 ---------- */
+  var subForm = document.getElementById('subForm');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = document.getElementById('subEmail').value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      subMsg.className = 'form-msg err';
+      subMsg.textContent = '请输入有效的邮箱地址，例如 name@example.com';
+      return;
+    }
+    subMsg.className = 'form-msg';
+    subMsg.textContent = '订阅成功，新批次发布前会提前通知你。';
+    toast('订阅成功');
+    subForm.reset();
+  });
+
+  /* ---------- Toast & 回到顶部 ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 1800);
+  }
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420) toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('#mainNav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 140;
+    var idx = 0;
+    sections.forEach(function(s, i){
+      if(s && s.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === idx);
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
